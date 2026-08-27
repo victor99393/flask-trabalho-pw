@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return """
-    <h1>Olá, mundo!</h1>
+    <h1>PROJETO FLASK</h1>
     <p>Projeto Flask da nossa dupla: Victor Augusto Oliveira Santos e Rithyê Amaral da Silva</p>
     """
 
